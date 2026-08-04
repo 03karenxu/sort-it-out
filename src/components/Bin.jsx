@@ -1,8 +1,9 @@
-function Bin({ emoji, text, onSelect }) {
+function Bin({ image, text, onSelect }) {
   return (
     <div className="bin" onClick={() => onSelect(text)}>
-      <span className="bin-emoji">{emoji}</span>
-      <p>{text}</p>
+      <img src={image} alt={text} className="bin-img" />
+
+      <p className="bin-label">{text}</p>
     </div>
   );
 }
